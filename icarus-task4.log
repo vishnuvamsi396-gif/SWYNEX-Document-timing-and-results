@@ -1,0 +1,26 @@
+Icarus Verilog simulation · GitHub Actions run 51923355151 · job 160535614195
+Source commit c312f26a2dfade5b2aa4628007cb307c6a066d10
+Excerpt of the job log, with runner timestamps removed. REAB = reset, enable, input_a, input_b.
+
+Setting up iverilog (12.0-2build2) ...
+Sample 1 ns  REAB=0000  expected=0  observed=0
+Sample 2 ns  REAB=0001  expected=0  observed=0
+Sample 3 ns  REAB=0010  expected=0  observed=0
+Sample 4 ns  REAB=0011  expected=0  observed=0
+Sample 5 ns  REAB=0100  expected=0  observed=0
+Sample 6 ns  REAB=0101  expected=0  observed=0
+Sample 7 ns  REAB=0110  expected=0  observed=0
+Sample 8 ns  REAB=0111  expected=1  observed=1
+Sample 9 ns  REAB=1000  expected=0  observed=0
+Sample 10 ns  REAB=1001  expected=0  observed=0
+Sample 11 ns  REAB=1010  expected=0  observed=0
+Sample 12 ns  REAB=1011  expected=0  observed=0
+Sample 13 ns  REAB=1100  expected=0  observed=0
+Sample 14 ns  REAB=1101  expected=0  observed=0
+Sample 15 ns  REAB=1110  expected=0  observed=0
+Sample 16 ns  REAB=1111  expected=0  observed=0
+Sample 17 ns  REAB=011x  expected=x  observed=x
+Sample 18 ns  REAB=011z  expected=x  observed=x
+Sample 19 ns  REAB=111x  expected=0  observed=0
+PASS: 16 supplied cases and 3 synthetic checks
+RTL matched the independent reference for all 19 intervals.
