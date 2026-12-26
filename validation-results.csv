@@ -1,0 +1,22 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Supplied REAB 0000,0,0,PASS,"trace.log line 1, 0 to 1 ns"
+T02,Supplied REAB 0001,0,0,PASS,"trace.log line 2, 1 to 2 ns"
+T03,Supplied REAB 0010,0,0,PASS,"trace.log line 3, 2 to 3 ns"
+T04,Enable low with both inputs high,0,0,PASS,"trace.log line 4, 3 to 4 ns"
+T05,Supplied REAB 0100,0,0,PASS,"trace.log line 5, 4 to 5 ns"
+T06,Supplied REAB 0101,0,0,PASS,"trace.log line 6, 5 to 6 ns"
+T07,B low,0,0,PASS,"trace.log line 7, 6 to 7 ns"
+T08,Enabled AND,1,1,PASS,"trace.log line 8, 7 to 8 ns"
+T09,Reset asserted with enable low,0,0,PASS,"trace.log line 9, 8 to 9 ns"
+T10,Supplied REAB 1001,0,0,PASS,"trace.log line 10, 9 to 10 ns"
+T11,Supplied REAB 1010,0,0,PASS,"trace.log line 11, 10 to 11 ns"
+T12,Supplied REAB 1011,0,0,PASS,"trace.log line 12, 11 to 12 ns"
+T13,Supplied REAB 1100,0,0,PASS,"trace.log line 13, 12 to 13 ns"
+T14,Supplied REAB 1101,0,0,PASS,"trace.log line 14, 13 to 14 ns"
+T15,Supplied REAB 1110,0,0,PASS,"trace.log line 15, 14 to 15 ns"
+T16,Reset dominates enabled inputs,0,0,PASS,"trace.log line 16, 15 to 16 ns"
+S01,Synthetic missing B (X),x,x,PASS,"trace.log line 17, 16 to 17 ns"
+S02,Synthetic nonbinary B (Z),x,x,PASS,"trace.log line 18, 17 to 18 ns"
+S03,Synthetic reset with unknown B,0,0,PASS,"trace.log line 19, 18 to 19 ns"
+M01,Synthetic T08 input_b = empty,reject,reject,PASS,Missing or nonbinary value in T08
+M02,Synthetic T08 input_b = 2,reject,reject,PASS,Missing or nonbinary value in T08

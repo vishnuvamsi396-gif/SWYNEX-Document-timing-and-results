@@ -1,0 +1,19 @@
+T01  [ 0, 1) ns  REAB=0000  expected=0  observed=0  PASS
+T02  [ 1, 2) ns  REAB=0001  expected=0  observed=0  PASS
+T03  [ 2, 3) ns  REAB=0010  expected=0  observed=0  PASS
+T04  [ 3, 4) ns  REAB=0011  expected=0  observed=0  PASS
+T05  [ 4, 5) ns  REAB=0100  expected=0  observed=0  PASS
+T06  [ 5, 6) ns  REAB=0101  expected=0  observed=0  PASS
+T07  [ 6, 7) ns  REAB=0110  expected=0  observed=0  PASS
+T08  [ 7, 8) ns  REAB=0111  expected=1  observed=1  PASS
+T09  [ 8, 9) ns  REAB=1000  expected=0  observed=0  PASS
+T10  [ 9,10) ns  REAB=1001  expected=0  observed=0  PASS
+T11  [10,11) ns  REAB=1010  expected=0  observed=0  PASS
+T12  [11,12) ns  REAB=1011  expected=0  observed=0  PASS
+T13  [12,13) ns  REAB=1100  expected=0  observed=0  PASS
+T14  [13,14) ns  REAB=1101  expected=0  observed=0  PASS
+T15  [14,15) ns  REAB=1110  expected=0  observed=0  PASS
+T16  [15,16) ns  REAB=1111  expected=0  observed=0  PASS
+S01  [16,17) ns  REAB=011x  expected=x  observed=x  PASS
+S02  [17,18) ns  REAB=011z  expected=x  observed=x  PASS
+S03  [18,19) ns  REAB=111x  expected=0  observed=0  PASS
