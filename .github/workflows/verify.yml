@@ -1,0 +1,33 @@
+name: Verify digital controller
+on:
+  push:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  simulate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install Icarus Verilog
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y iverilog
+      - name: Compare Verilog with the practice data and reference trace
+        run: |
+          python3 verify.py
+          iverilog -g2012 -s tb -o sim controller.v tb.v
+          vvp sim
+          python3 verify.py --check-rtl
+      - name: Save trace and measurements
+        uses: actions/upload-artifact@v4
+        with:
+          name: controller-results
+          path: |
+            controller.vcd
+            rtl-results.txt
+            trace.log
+            validation-results.csv
